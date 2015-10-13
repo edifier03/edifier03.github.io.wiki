@@ -1,1 +1,1 @@
-back [HOME](https://github.com/edifier03/edifier03.github.io/wiki)
+[HOME](https://github.com/edifier03/edifier03.github.io/wiki)
