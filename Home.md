@@ -6,5 +6,5 @@
    * [nginx 安装](https://github.com/edifier03/edifier03.github.io/wiki/安装)
    * [nginx 相关概念](https://github.com/edifier03/edifier03.github.io/wiki/nginx相关概念)
 3. 优化相关
-   * JVM调优 (https://github.com/edifier03/edifier03.github.io/wiki/JVM调优)
+   * [JVM调优] (https://github.com/edifier03/edifier03.github.io/wiki/JVM调优)
 4. 其他 
