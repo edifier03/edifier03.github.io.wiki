@@ -7,4 +7,6 @@
    * [nginx 相关概念](https://github.com/edifier03/edifier03.github.io/wiki/nginx相关概念)
 3. 优化相关
    * [JVM调优] (https://github.com/edifier03/edifier03.github.io/wiki/JVM调优)
-4. 其他 
+4. 操作系统相关
+   * [ubuntu](https://github.com/edifier03/edifier03.github.io/wiki/ubuntu) 
+   * [Synergy](https://github.com/edifier03/edifier03.github.io/wiki/Synergy)
