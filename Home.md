@@ -1,5 +1,5 @@
 1. 《GIT 使用手册》
    * [环境搭建](https://github.com/edifier03/edifier03.github.io/wiki/环境搭建)
    * [配置用户名密码](https://github.com/edifier03/edifier03.github.io/wiki/配置用户名密码)
-2. 《Nginx 反向代理》 
+2. 《Nginx 反向代理》 学习笔记
    * [介绍]()
