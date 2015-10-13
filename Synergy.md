@@ -4,4 +4,4 @@
 
 ### 设置
 注意设置setting 【interface】和 【process mode】
-![设置截图](https://github.com/edifier03/edifier03.github.io/blob/master/WIKI/IMG/Synergy/%E9%85%8D%E7%BD%AE1.jpg)
+![设置截图](https://raw.githubusercontent.com/wiki/edifier03/edifier03.github.io/img/Synergy%E9%85%8D%E7%BD%AE.jpg)
