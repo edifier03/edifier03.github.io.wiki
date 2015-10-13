@@ -4,4 +4,4 @@
 2. 《Nginx 反向代理》 学习笔记
    * [工作原理](https://github.com/edifier03/edifier03.github.io/wiki/工作原理)
    * [nginx 安装](https://github.com/edifier03/edifier03.github.io/wiki/安装)
-   * [nginx 相关概念](https://github.com/edifier03/edifier03.github.io/wiki/相关概念)
+   * [nginx 相关概念](https://github.com/edifier03/edifier03.github.io/wiki/nginx相关概念)
