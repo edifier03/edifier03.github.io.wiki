@@ -1,3 +1,5 @@
+# 描述
+  http+json方式可以代替大部分webservice的情况，其中axis2 cxf 找到了异步方法。http+json 没有webservice 体系完整，貌似在权限上实现不如webservice 好
 # 实现方法
 * axis1:http://ws.apache.org/axis/<br/>
 * axis2:http://axis.apache.org/axis2/java/core/<br/>
