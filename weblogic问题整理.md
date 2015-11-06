@@ -3,7 +3,7 @@
 
 **整个问题是由于开启注释功能，包写到了com下，weblogic 有很多包都在com下，所以也跟着一起扫描了。折腾了2天，再tomcat下没有出现这个问题**
 
-* <2015-11-6 下午12时00分52秒 CST> <Warning> <HTTP> <BEA-101162> <User defined listener org.springframework.web.context.ContextLoaderListener failed: org.springframework.beans.factory.BeanCreationException: Error creating bean with name 'sqlSessionFactory' defined in ServletContext resource [/WEB-INF/conf/applicationContext_Common.xml]: Invocation of init method failed; nested exception is java.lang.NoSuchMethodError: oracle.i18n.text.converter.CharacterConverterOGS.getInstance(I)Loracle/sql/converter/CharacterConverters;.
+* User defined listener org.springframework.web.context.ContextLoaderListener failed: org.springframework.beans.factory.BeanCreationException: Error creating bean with name 'sqlSessionFactory' defined in ServletContext resource [/WEB-INF/conf/applicationContext_Common.xml]: Invocation of init method failed; nested exception is java.lang.NoSuchMethodError: oracle.i18n.text.converter.CharacterConverterOGS.getInstance(I)Loracle/sql/converter/CharacterConverters;.
 org.springframework.beans.factory.BeanCreationException: Error creating bean with name 'sqlSessionFactory' defined in ServletContext resource [/WEB-INF/conf/applicationContext_Common.xml]: Invocation of init method failed; nested exception is java.lang.NoSuchMethodError: oracle.i18n.text.converter.CharacterConverterOGS.getInstance(I)Loracle/sql/converter/CharacterConverters;
         at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.initializeBean(AbstractAutowireCapableBeanFactory.java:1455)
         at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.doCreateBean(AbstractAutowireCapableBeanFactory.java:519)
@@ -18,8 +18,8 @@ Caused By: java.lang.NoSuchMethodError: oracle.i18n.text.converter.CharacterConv
         at oracle.sql.CharacterSet.make(CharacterSet.java:440)
         at oracle.jdbc.driver.DBConversion.<init>(DBConversion.java:145)
         Truncated. see log file for complete stacktrace
->
 
 
-这个问题是由于jar包冲突，weblogic自带oracle的这个包 ojdbc14.jar
+
+**这个问题是由于jar包冲突，weblogic自带oracle的这个包 ojdbc14.jar**
   
