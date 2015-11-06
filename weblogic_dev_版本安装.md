@@ -1,1 +1,1 @@
-文章链接：[ubuntu 10.10 上搭建 weblogic](http://wenzhang.baidu.com/article/view?key=9f849d6e7c0e5e2e-14447101http://wenzhang.baidu.com/article/view?key=5d05c517de5c3213-1446478024
+文章链接：[ubuntu 10.10 上搭建 weblogic](http://wenzhang.baidu.com/article/view?key=5d05c517de5c3213-1446478024)
