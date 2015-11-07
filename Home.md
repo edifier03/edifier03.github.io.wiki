@@ -4,7 +4,7 @@
    * [WIKI帮助](https://github.com/edifier03/edifier03.github.io/wiki/WIKI帮助)
 2. 《Nginx 反向代理》 学习笔记
    * [工作原理](https://github.com/edifier03/edifier03.github.io/wiki/工作原理)
-   * [nginx 安装](https://github.com/edifier03/edifier03.github.io/wiki/安装)
+   * [ningx例子](https://github.com/edifier03/edifier03.github.io/wiki/ningx例子)
    * [nginx 相关概念](https://github.com/edifier03/edifier03.github.io/wiki/nginx相关概念)
 3. 优化相关
    * [JVM调优] (https://github.com/edifier03/edifier03.github.io/wiki/JVM调优)
