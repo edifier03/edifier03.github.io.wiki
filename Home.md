@@ -11,7 +11,6 @@
 4. 操作系统相关
    * [ubuntu](https://github.com/edifier03/edifier03.github.io/wiki/ubuntu) 
    * [Synergy](https://github.com/edifier03/edifier03.github.io/wiki/Synergy)
-   * [Linux](https://github.com/edifier03/edifier03.github.io/wiki/Linux)
 5. 部署等 
    * [weblogic](https://github.com/edifier03/edifier03.github.io/wiki/weblogic) 
    * [tomcat](https://github.com/edifier03/edifier03.github.io/wiki/tomcat) 
