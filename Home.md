@@ -15,5 +15,6 @@
 5. 部署等 
    * [weblogic](https://github.com/edifier03/edifier03.github.io/wiki/weblogic) 
    * [tomcat](https://github.com/edifier03/edifier03.github.io/wiki/tomcat) 
+   * [JDK安装](https://github.com/edifier03/edifier03.github.io/wiki/linux jdk 安装)
 6. 其他
    * [其他](https://github.com/edifier03/edifier03.github.io/wiki/其他) 
