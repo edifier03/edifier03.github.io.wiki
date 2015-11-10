@@ -1,0 +1,1 @@
+文章链接：[mybatis redis配置](http://wenzhang.baidu.com/article/view?key=a7ea309bad8001e4-1447129292)
