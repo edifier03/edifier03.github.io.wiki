@@ -16,5 +16,7 @@
    * [tomcat](https://github.com/edifier03/edifier03.github.io/wiki/tomcat) 
    * [JDK安装](https://github.com/edifier03/edifier03.github.io/wiki/linux jdk 安装)
    * [redis](https://github.com/edifier03/edifier03.github.io/wiki/linux redis)
-6. 其他
+6. 框架等
+   * [REST](https://github.com/edifier03/edifier03.github.io/wiki/REST)  
+7. 其他
    * [其他](https://github.com/edifier03/edifier03.github.io/wiki/其他) 
