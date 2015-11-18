@@ -7,4 +7,17 @@
             需要引入包：validation-api-1.0.0.GA.jar
          * classNotFound:jboos****  <br/>
             需要引入包：jboss-logging-3.1.0.GA.jar
-   
+   * bean validation <br/>
+     `@Null 验证对象是否为空` <br/>
+     `@NotNull 验证对象是否为非空` <br/>
+     `@AssertTrue 验证 Boolean 对象是否为 true` <br/>
+     `@AssertFalse 验证 Boolean 对象是否为 false` <br/>
+     `@Min 验证 Number 和 String 对象是否大等于指定的值` <br/>
+     `@Max 验证 Number 和 String 对象是否小等于指定的值` <br/>
+     `@DecimalMin 验证 Number 和 String 对象是否大等于指定的值，小数存在精度` <br/>
+     `@DecimalMax 验证 Number 和 String 对象是否小等于指定的值，小数存在精度` <br/>
+     `@Size 验证对象（Array,Collection,Map,String）长度是否在给定的范围之内` <br/>
+     `@Digits 验证 Number 和 String 的构成是否合法` <br/>
+     `@Past 验证 Date 和 Calendar 对象是否在当前时间之前` <br/>
+     `@Future 验证 Date 和 Calendar 对象是否在当前时间之后` <br/>
+     `@Pattern 验证 String 对象是否符合正则表达式的规则` <br/>
