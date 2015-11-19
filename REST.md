@@ -21,4 +21,4 @@
      `@Past 验证 Date 和 Calendar 对象是否在当前时间之前` <br/>
      `@Future 验证 Date 和 Calendar 对象是否在当前时间之后` <br/>
      `@Pattern 验证 String 对象是否符合正则表达式的规则` <br/>
-    * validation校验不通过时抛出的是：org.springframework.web.bind.MethodArgumentNotValidException而不是validationException异常
+    * validation校验不通过时抛出的是：org.springframework.web.bind.MethodArgumentNotValidException而不是validationException异常,并且可以使用e.getBindingResult().getFieldError().getDefaultMessage();得到自定义异常。
