@@ -9,6 +9,9 @@
          * classNotFound:jboos****  <br/>
             需要引入包：jboss-logging-3.1.0.GA.jar
    * bean validation <br/>
+     `@Valid 自定义对象等 List<Bean>等，进行向下引用校验` <br/>
+
+
      `@Null 验证对象是否为空` <br/>
      `@NotNull 验证对象是否为非空` <br/>
      `@AssertTrue 验证 Boolean 对象是否为 true` <br/>
