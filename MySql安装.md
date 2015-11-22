@@ -5,3 +5,5 @@
   之后：`D:\tools\mysql_5.6.24_winx64\bin>net start mysql` <br/>
   `MySQL 服务正在启动 .` <br/>
   `MySQL 服务已经启动成功。` <br/>
+* Mysql环境配置问题  <br/>
+  配置环境变量PATH:
