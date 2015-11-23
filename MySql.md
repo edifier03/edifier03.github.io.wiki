@@ -1,1 +1,2 @@
 * [MySql安装](https://github.com/edifier03/edifier03.github.io/wiki/MySql安装)
+* [Mysql_Springmvc配置](https://github.com/edifier03/edifier03.github.io/wiki/Mysql_Springmvc配置)
