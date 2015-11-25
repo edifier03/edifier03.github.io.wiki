@@ -1,1 +1,2 @@
-* [Rest基本问题](http://wenzhang.baidu.com/article/view?key=26e697f4f3e1118b-1446983003)
+* [Rest基本问题](https://github.com/edifier03/edifier03.github.io/wiki/Rest基本问题)
+* [Rest之security](https://github.com/edifier03/edifier03.github.io/wiki/Rest之security)
