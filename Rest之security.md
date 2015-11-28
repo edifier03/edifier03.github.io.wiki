@@ -2,6 +2,8 @@
    * web.xml中配置相应的拦截器springSecurityFilterChain 处理类 DelegatingFilterProxy
    * 配置一个security.xml 内容见 REST工程 
 *  代码详解
+   * `public class MySecurityMetadataSource implements FilterInvocationSecurityMetadataSource` <br/>
+      loadResourceDefine（） 自定义的权限，在项目启动的时候，调用，可以将数据库中的数据存储到缓存中。
    * `public class SessionTokenAuthenticationFilter extends AbstractSecurityInterceptor implements Filter` <br/>
       afterPropertiesSet() 需要手动设置 accessDecisionManager authenticationManager <br/>
       doFilter() <br/>
