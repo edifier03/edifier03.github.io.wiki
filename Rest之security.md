@@ -16,3 +16,5 @@
    *  `public class SessionTokenAuthenticationProvider implements AuthenticationProvider, InitializingBean ` <br/>
       authenticate（） <br/>
       `SessionTokenAuthentication result = new SessionTokenAuthentication(AuthorityUtils.createAuthorityList( new String[] { "ROLE_ADMIN" } ), sessionToken );`  <br/>
+   *  `public class SessionTokenAuthenticationEntryPoint implements AuthenticationEntryPoint`  <br/>
+       处理security的异常。
