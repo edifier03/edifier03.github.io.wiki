@@ -5,6 +5,6 @@
     用户角色的问题，可以先建立个用户，或者使用root用户
     `CREATE USER 'john'@'192.168.189.%' IDENTIFIED BY '';`  <br/>
     `update user set host = '%' where user = 'root';` <br/>
-    `flush privileges`  <br/>   //这句话很重要，否则无效
+    `flush privileges`    //这句话很重要，否则无效 <br/> 
     `select host, user from user;`  <br/>
    
