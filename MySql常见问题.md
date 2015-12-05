@@ -7,4 +7,6 @@
     `update user set host = '%' where user = 'root';` <br/>
     `flush privileges`    //这句话很重要，否则无效 <br/> 
     `select host, user from user;`  <br/>
+* `key file does not start with a group`  <br/>
+  `--defaults-file=/etc/XXX.cnf` 由于cnf文件中没有设置key file:`[mysql-proxy]` 
    
