@@ -18,4 +18,7 @@
      自增，相当于i+=j,例如：`db.表名.update({"name":"jack"},{$inc:{"age":30}})` 在原有的age基础上+30  <br/> 
    * $set <br/> 
      局部修改，相当于update set,例如：`db.表名.update({"name":"jack"},{$set:{"age":30}})` 将原来的age改为30，其他字段不变，不同于上面的改。<br/> 
+* 转义字符 <br/> 
+  1. >, >=, <, <=, !=, =。
+  2. "$gt", "$gte", "$lt", "$lte", "$ne", 
     
