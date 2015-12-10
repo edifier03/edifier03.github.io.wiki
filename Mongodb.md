@@ -36,6 +36,12 @@
       `mongoexport -d test -c test1 -f id,name --csv -o d:\data\test.csv`  <br/>
     * json <br/>
       `mongoexport -d test -c test1 -o d:\data\test.json`  <br/>
-  
+  * 导入  <br/>
+    * DUMP <br/>
+      `mongorestore -h 127.0.0.1:27017 -d test --directoryperdb d:\data\dump\test` 需要设置到导出的下一级目录  <br/>
+    * CSV <br/>
+      `mongoimport -d test -c test1 --type csv --headerline --file d:\data\test.csv` <br/>
+    * json <br/>
+      `mongoimport -d test -c test1 --file d:\data\test.json`  <br/>
   
     
