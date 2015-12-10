@@ -21,4 +21,13 @@
 * 转义字符 <br/> 
   1. >, >=, <, <=, !=, =。
   2. "$gt", "$gte", "$lt", "$lte", "$ne", 
+* 数据库操作 <br/>
+  * 删除数据库 <br/>
+    `use dbname` `db.dropDatabase()` <br/>
+  * 查看数据库  <br/>
+    `show dbs`  <br/>
+  * 创建数据库   <br/>
+    `use newdbname` 如果没有则创建，并且插入一个对象，后就可以看到了  <br/>
+  
+  
     
