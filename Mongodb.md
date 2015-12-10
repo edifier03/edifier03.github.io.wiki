@@ -28,6 +28,14 @@
     `show dbs`  <br/>
   * 创建数据库   <br/>
     `use newdbname` 如果没有则创建，并且插入一个对象，后就可以看到了  <br/>
+* 数据库导入导出 <br/>
+  * 导出 <br/>
+    * DUMP <br/>
+      `mongodump -h 127.0.0.1:27017 -d test -o d:\data\dump`  <br/>
+    * CSV <br/>
+      `mongoexport -d test -c test1 -f id,name --csv -o d:\data\test.csv`  <br/>
+    * json <br/>
+      `mongoexport -d test -c test1 -o d:\data\test.json`  <br/>
   
   
     
