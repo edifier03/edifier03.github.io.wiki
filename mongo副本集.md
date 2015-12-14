@@ -10,3 +10,4 @@
    * 仲裁服务器: `mongod --dbpath=[db路径] --port [端口号] --replSet [集群名]/[主服务器ip:端口]`
    * 服务器1：admin db 后 `rs.addArb("[仲裁服务器ip:端口]")`
    * 服务器1: `rs.status()` //查看状态
+* 当主服务器断开，从服务器会顶上。
