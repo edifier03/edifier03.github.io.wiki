@@ -8,3 +8,5 @@
      `use local` <br/>
      `db.sources.insert({"host":""})` //主服务器地址：端口号 <br/>
      'use test'  <br/>
+* 读写分离 
+      mongodb，在默认情况下，从属数据库不支持数据读取，但是在驱动中提供了一个slaveOkey，让我们可以读取从数据库，减轻主数据库的压力。
