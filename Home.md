@@ -22,3 +22,4 @@
    * [REST](https://github.com/edifier03/edifier03.github.io/wiki/REST)  
 7. 其他
    * [其他](https://github.com/edifier03/edifier03.github.io/wiki/其他) 
+   * [原理等](https://github.com/edifier03/edifier03.github.io/wiki/原理等) 
