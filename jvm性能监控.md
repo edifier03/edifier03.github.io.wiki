@@ -14,7 +14,7 @@
   * 垃圾收集前后永久代的占用量
   * 是否老年代或永久代的占用出发了Full GC
   * 应用是否显示调用了 system.gc()
-* sudo java -xx:+PrintGCDetails Test(system.gc()) <br/>
+* sudo java -XX:+PrintGCDetails Test(system.gc()) <br/>  命令注意大小写-XX 大写
 `[GC` //说明是minor GC <br/>
 `[PSYoungGen: 307K->304K(17920K)] `//[新生代:GC之前新生代的占用量->GC后新生代的占用量(eden和一个survivor正被占用量只和)] <br/>
 ` 307K->304K(58944K), `// GC前java堆占用量->GC后java堆占用量(java堆总量) <br/>
@@ -29,3 +29,9 @@
 ` 0.0077910 secs]`  // full gc 花费的时间 <br/>
 ` [Times: user=0.01 sys=0.00, real=0.01 secs]`  // 同 minor GC  <br/>
 //在非system出发的情况下，主要看老年代|永久代 GC前占用量接近总量，就是本次出发fullGC的原因；  <br/>
+
+* CMS   sudo java -XX:+PrintGCDetails -XX:+UseConcMarkSweepGC Test <br/>
+  ParNew 多线程GC DefNew 串行GC
+
+  
+
