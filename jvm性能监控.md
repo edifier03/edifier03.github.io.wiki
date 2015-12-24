@@ -31,7 +31,9 @@
 //在非system出发的情况下，主要看老年代|永久代 GC前占用量接近总量，就是本次出发fullGC的原因；  <br/>
 
 * CMS   sudo java -XX:+PrintGCDetails -XX:+UseConcMarkSweepGC Test <br/>
-  ParNew 多线程GC DefNew 串行GC
+  ParNew 多线程GC DefNew 串行GC <br/>
+  java堆总量-新生代总量=老年代总量 <br/>
+  清除开始和结束时，java堆的占用几乎没有怎么降低；或者对象以不小于CMS并行清除垃圾对象的速度被提升到了老年代；说明JVM需要优化；
 
   
 
