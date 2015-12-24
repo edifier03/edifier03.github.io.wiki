@@ -14,6 +14,10 @@
   * 垃圾收集前后永久代的占用量
   * 是否老年代或永久代的占用出发了Full GC
   * 应用是否显示调用了 system.gc()
+* 相关指令
+  * -XX:+PrintGCDetails 打印GC信息
+  * -XX:+PrintGCTimeStamps 输出jvm启动以来到垃圾收集之间流逝的秒数
+  * -XX:+UseConcMarkSweepGC 使用 CMS
 * sudo java -XX:+PrintGCDetails Test(system.gc()) <br/>  命令注意大小写-XX 大写
 `[GC` //说明是minor GC <br/>
 `[PSYoungGen: 307K->304K(17920K)] `//[新生代:GC之前新生代的占用量->GC后新生代的占用量(eden和一个survivor正被占用量只和)] <br/>
