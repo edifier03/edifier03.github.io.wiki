@@ -1,3 +1,7 @@
 * [内存模型算法等](https://github.com/edifier03/edifier03.github.io/wiki/内存模型算法等)
 * [jvm垃圾收集器](https://github.com/edifier03/edifier03.github.io/wiki/jvm垃圾收集器)
 * [jvm性能监控](https://github.com/edifier03/edifier03.github.io/wiki/jvm性能监控)
+* [jvm需要优化情况](https://github.com/edifier03/edifier03.github.io/wiki/jvm需要优化情况)
+
+
+
