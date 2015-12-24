@@ -20,13 +20,12 @@
 ` 307K->304K(58944K), `// GC前java堆占用量->GC后java堆占用量(java堆总量) <br/>
 ` 0.0022570 secs]` //垃圾收集花费的时间 <br/>
 `[Times: user=0.00 sys=0.01, real=0.00 secs] `//cpu使用时间 user=GC执行非操作系统调用指令耗费的CPU时间 sys=GC执行操作系统调用所耗费的cpu时间(由于是使用system.gc触发的?) real=GC的实际时间 <br/>
-
-`[Full GC`  // Full GC <br/>
-`(System)` // system.gc()? <br/>
-`[PSYoungGen: 304K->0K(17920K)]` //[新生代:GC之前新生代的占用量->GC后新生代的占用量(eden和一个survivor正被占用量只和)] <br/>
-`[ParOldGen: 0K->197K(41024K)]` // [老年代：GC前老年代占用量->GC后老年代占用量(老年代的大小)]  <br/>
-`304K->197K(58944K)` //GC前java堆占用量->GC后java堆占用量可看作FullGC的实时数据(java堆总量) <br/>
-`[PSPermGen: 2524K->2523K(21248K)],` //[永久代：GC前永久带占用量->GC后永久带占用量(永久代大小)] <br/>
-`0.0077910 secs]`  // full gc 花费的时间 <br/>
-`[Times: user=0.01 sys=0.00, real=0.01 secs]`  // 同 minor GC
-
+` [Full GC`  // Full GC <br/>
+` (System)` // system.gc()? <br/>
+` [PSYoungGen: 304K->0K(17920K)]` //[新生代:GC之前新生代的占用量->GC后新生代的占用量(eden和一个survivor正被占用量只和)] <br/>
+` [ParOldGen: 0K->197K(41024K)]` // [老年代：GC前老年代占用量->GC后老年代占用量(老年代的大小)]  <br/>
+` 304K->197K(58944K)` //GC前java堆占用量->GC后java堆占用量可看作FullGC的实时数据(java堆总量) <br/>
+` [PSPermGen: 2524K->2523K(21248K)],` //[永久代：GC前永久带占用量->GC后永久带占用量(永久代大小)] <br/>
+` 0.0077910 secs]`  // full gc 花费的时间 <br/>
+` [Times: user=0.01 sys=0.00, real=0.01 secs]`  // 同 minor GC  <br/>
+//在非system出发的情况下，主要看老年代|永久代 GC前占用量接近总量，就是本次出发fullGC的原因；  <br/>
