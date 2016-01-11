@@ -3,6 +3,7 @@
 * [jvm垃圾收集器](https://github.com/edifier03/edifier03.github.io/wiki/jvm垃圾收集器)
 * [jvm性能监控](https://github.com/edifier03/edifier03.github.io/wiki/jvm性能监控)
 * [jvm需要优化情况](https://github.com/edifier03/edifier03.github.io/wiki/jvm需要优化情况)
+* [NetBeans远程性能分析](https://github.com/edifier03/edifier03.github.io/wiki/NetBeans远程性能分析)
 
 
 
