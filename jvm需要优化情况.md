@@ -5,3 +5,8 @@
 
 * 当GC日志出现OutOfMenmeryErro时：
   1. 可以尝试增加JVM的物理内存；老年代引起的：增加-Xms -Xmx值；永久代引起的：增加-XX:PermSize和-XX:MaxPermSize
+
+* 计算活跃数据大小
+  1. 应用程序处于稳定态，老年代、永久代占用java堆大小；
+  2. 确保FullGC时系统在稳定态；
+  注： 可以使用VisualVM 和 JConsole 人工触发full GC: 命令：jvisualvm  jconsol
