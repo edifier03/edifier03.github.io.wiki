@@ -6,6 +6,7 @@
     port 6379  <br/>
     logfile ""
 * 启动redis <br/>
+    在redis安装路径下，3.0版本实在src下
     ./redis-server & <br/>
 * 测试是否启动成功返回PONG
     ./redis-cli ping <br/>
